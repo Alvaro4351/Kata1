@@ -57,7 +57,7 @@ The clone opens on `master` and prints the same result as the original project.
 
 ## Video
 
-[Watch the video on YouTube](VIDEO_LINK)
+https://youtu.be/ZX-rueyD-zo
 
 ## Kata repetitions
 
